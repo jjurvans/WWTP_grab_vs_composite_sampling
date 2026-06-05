@@ -1,0 +1,51 @@
+SampleID;Plant;Sample;Date;Month
+NGS3389;WWTP1;Biosolids;1/11/2018;1
+NGS3620;WWTP1;Effluent grab;1/11/2018;1
+NGS3621;WWTP1;Effluent composite;1/11/2018;1
+NGS3622;WWTP1;Influent grab;1/11/2018;1
+NGS3623;WWTP1;Influent composite;1/11/2018;1
+NGS3439;WWTP2;Biosolids;6/12/2018;6
+NGS3416;WWTP2;Effluent grab;6/12/2018;6
+NGS3417;WWTP2;Effluent composite;6/12/2018;6
+NGS3418;WWTP2;Influent grab;6/12/2018;6
+NGS3419;WWTP2;Influent composite;6/12/2018;6
+NGS3393;WWTP2;Biosolids;3/7/2018;3
+NGS3379;WWTP2;Effluent grab;3/7/2018;3
+NGS3380;WWTP2;Effluent composite;3/7/2018;3
+NGS3381;WWTP2;Influent grab;3/7/2018;3
+NGS3382;WWTP2;Influent composite;3/7/2018;3
+NGS3392;WWTP1;Biosolids;2/7/2018;2
+NGS3351;WWTP1;Effluent grab;2/7/2018;2
+NGS3352;WWTP1;Effluent composite;2/7/2018;2
+NGS3353;WWTP1;Influent grab;2/7/2018;2
+NGS3354;WWTP1;Influent composite;2/7/2018;2
+NGS3396;WWTP1;Biosolids;3/21/2018;3
+NGS3671;WWTP1;Effluent grab;3/21/2018;3
+NGS3672;WWTP1;Effluent composite;3/21/2018;3
+NGS3669;WWTP1;Influent grab;3/21/2018;3
+NGS3670;WWTP1;Influent composite;3/21/2018;3
+NGS3394;WWTP1;Biosolids;3/7/2018;3
+NGS3667;WWTP1;Effluent grab;3/7/2018;3
+NGS3668;WWTP1;Effluent composite;3/7/2018;3
+NGS3666;WWTP1;Influent grab;3/7/2018;3
+NGS3665;WWTP1;Influent composite;3/7/2018;3
+NGS3438;WWTP1;Biosolids;5/22/2018;5
+NGS3681;WWTP1;Effluent grab;5/22/2018;5
+NGS3678;WWTP1;Effluent composite;5/22/2018;5
+NGS3680;WWTP1;Influent grab;5/22/2018;5
+NGS3679;WWTP1;Influent composite;5/22/2018;5
+NGS3440;WWTP1;Biosolids;6/12/2018;6
+NGS3676;WWTP1;Effluent grab;6/12/2018;6
+NGS3675;WWTP1;Effluent composite;6/12/2018;6
+NGS3677;WWTP1;Influent grab;6/12/2018;6
+NGS3674;WWTP1;Influent composite;6/12/2018;6
+NGS3447;WWTP1;Biosolids;8/28/2018;8
+NGS3696;WWTP1;Effluent grab;8/28/2018;8
+NGS3697;WWTP1;Effluent composite;8/28/2018;8
+NGS3699;WWTP1;Influent grab;8/28/2018;8
+NGS3698;WWTP1;Influent composite;8/28/2018;8
+NGS3364;WWTP1;Biosolids;11/1/2017;11
+NGS3344;WWTP1;Effluent grab;11/1/2017;11
+NGS3345;WWTP1;Effluent composite;11/1/2017;11
+NGS3342;WWTP1;Influent grab;11/1/2017;11
+NGS3343;WWTP1;Influent composite;11/1/2017;11
